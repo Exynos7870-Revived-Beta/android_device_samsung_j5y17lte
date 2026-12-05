@@ -6,7 +6,7 @@
 /dev/block/platform/13540000.dwmmc0/by-name/SYSTEM     /system     ext4   defaults                defaults
 /dev/block/platform/13540000.dwmmc0/by-name/VENDOR     /vendor     ext4   defaults                defaults
 /dev/block/platform/13540000.dwmmc0/by-name/CACHE      /cache      ext4   noatime,nosuid,nodev    defaults
-/dev/block/platform/13540000.dwmmc0/by-name/USERDATA   /data       ext4   noatime,nosuid,nodev    fileencryption=ice
+/dev/block/platform/13540000.dwmmc0/by-name/USERDATA   /data       ext4   noatime,nosuid,nodev    fileencryption=aes-256-xts:aes-256-cts:v1
 /dev/block/platform/13540000.dwmmc0/by-name/EFS        /efs        ext4   noatime,nosuid,nodev    defaults
 /dev/block/platform/13540000.dwmmc0/by-name/CPEFS      /cpefs      ext4   noatime,nosuid,nodev    defaults
 /dev/block/platform/13540000.dwmmc0/by-name/RADIO      /modem      emmc   defaults                defaults
