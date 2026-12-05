@@ -35,6 +35,9 @@ on property:hwservicemanager.ready=true
     start keymaster-3-0
     start gatekeeper-1-0
 
+on property:ro.crypto.type=file
+    install_keyring
+
 service mobicore /vendor/bin/mcDriverDaemon -r /vendor/app/mcRegistry/FFFFFFFF000000000000000000000001.drbin -r /vendor/app/mcRegistry/ffffffffd0000000000000000000000a.tlbin -r /vendor/app/mcRegistry/ffffffffd00000000000000000000016.tlbin
     user root
     group root
