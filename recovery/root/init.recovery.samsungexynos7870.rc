@@ -28,7 +28,8 @@ on post-fs
     mkdir /efs 0771 radio system
     mount ext4 /dev/block/platform/13540000.dwmmc0/by-name/EFS /efs nosuid nodev noatime
     mkdir /efs/TEE 0770 radio system
-    mkdir /mnt/vendor/efs/TEE 0770 radio system
+    mkdir /mnt/vendor 0755 root root
+    symlink /efs /mnt/vendor/efs
 
 on property:hwservicemanager.ready=true
     start mobicore
