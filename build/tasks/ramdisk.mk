@@ -1,7 +1,7 @@
 ifeq ($(TARGET_DEVICE),j5y17lte)
 
 ifeq ($(BOARD_RAMDISK_USE_LZMA),true)
-COMPRESSION_COMMAND := $(LZMA) -9 -f -c
+COMPRESSION_COMMAND := prebuilts/build-tools/linux-x86/bin/xz --format=lzma -9 -e -f -c
 endif
 
 RAMDISK_COMPRESSION_STAMP := $(PRODUCT_OUT)/obj/recovery-ramdisk-compression.txt
