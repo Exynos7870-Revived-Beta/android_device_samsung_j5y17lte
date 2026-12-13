@@ -141,5 +141,5 @@ TW_HAS_DOWNLOAD_MODE := true
 TARGET_COPY_OUT_VENDOR := vendor
 
 # PitchBlack Recovery Project
-MAINTAINER := "batuhantrkgl"
+MAINTAINER := batuhantrkgl
 PB_DISABLE_DEFAULT_TREBLE_COMP := true
