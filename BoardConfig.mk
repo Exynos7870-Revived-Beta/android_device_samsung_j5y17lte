@@ -51,6 +51,7 @@ ALLOW_MISSING_DEPENDENCIES := true
 TW_INCLUDE_CRYPTO := true
 TW_INCLUDE_CRYPTO_FBE := true
 TW_INCLUDE_FBE := true
+TW_INCLUDE_FBE_METADATA_DECRYPT := true
 TW_FORCE_KEYMASTER_VER := true
 TW_DEFAULT_KEYMASTER_VERSION := 3.0
 PLATFORM_VERSION := 99.87.36
@@ -113,6 +114,8 @@ TW_BRIGHTNESS_PATH := "/sys/class/backlight/panel/brightness"
 TW_CUSTOM_CPU_TEMP_PATH := "/sys/class/thermal/thermal_zone0/temp"
 TW_BACKUP_EXCLUSIONS := /data/fonts
 TW_INCLUDE_REPACKTOOLS := true
+TW_USE_NEW_MINADBD := true
+TW_INCLUDE_RESETPROP := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 # Off on purpose: the extra fonts and translations do not fit the 32 MiB window
 TW_EXTRA_LANGUAGES := false
