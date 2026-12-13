@@ -120,7 +120,6 @@ TW_EXCLUDE_DEFAULT_USB_INIT := true
 # Off on purpose: the extra fonts and translations do not fit the 32 MiB window
 TW_EXTRA_LANGUAGES := false
 TW_DEFAULT_LANGUAGE := en
-TW_INCLUDE_NTFS_3G := true
 TW_MAX_BRIGHTNESS := 255
 TW_DEFAULT_BRIGHTNESS := 162
 TW_THEME := portrait_hdpi
@@ -129,7 +128,6 @@ TWRP_INCLUDE_LOGCAT := true
 TARGET_USES_LOGD := true
 TW_USE_TOOLBOX := true
 TW_EXCLUDE_BASH := true
-TW_EXCLUDE_NANO := true
 TW_EXCLUDE_ZIP := true
 TW_NO_EXFAT_FUSE := true
 TW_EXCLUDE_TZDATA := true
@@ -139,3 +137,8 @@ TW_HAS_DOWNLOAD_MODE := true
 
 # Vendor separation
 TARGET_COPY_OUT_VENDOR := vendor
+TW_EXCLUDE_APEX := true
+TW_EXCLUDE_TWRPAPP := true
+TW_EXCLUDE_PYTHON := true
+TW_INCLUDE_FUSE_NTFS := false
+TW_INCLUDE_NTFS_3G := false
